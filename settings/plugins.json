@@ -1,0 +1,22 @@
+{
+  "plugins": [
+    {
+      "id": "cuni0716.monokai-pro-ce-theme",
+      "version": "2.0.0",
+      "catalog": "community",
+      "enabled": true
+    },
+    {
+      "id": "stablyai.orca-docx",
+      "version": "2.0.1",
+      "catalog": "official",
+      "enabled": true
+    },
+    {
+      "id": "stablyai.orca-excalidraw",
+      "version": "2.7.0",
+      "catalog": "official",
+      "enabled": true
+    }
+  ]
+}

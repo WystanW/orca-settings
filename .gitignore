@@ -1,0 +1,10 @@
+.env*
+*.db
+*.db-*
+*.sqlite*
+*.log
+*.key
+*.pem
+Cookies*
+node_modules/
+.DS_Store
